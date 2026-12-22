@@ -4,8 +4,8 @@ The raw files are too large to include (the trade file is about 45 MB). Download
 
 | Save as | Dataset | Rows | Period |
 |---|---|---|---|
-| `eurostat_food_price_raw.csv` | Eurostat `prc_fpmt_m` | 37,448 | 2005-01 to 2026-07 |
-| `eurostat_comext_trade_raw.csv` | Eurostat Comext `ds-045409` | 165,106 | 2005-01 to 2026-06 |
+| `eurostat_food_price_raw.csv` | Eurostat `prc_fpmt_m` | 37,883 | 2005-01 to 2026-10 |
+| `eurostat_comext_trade_raw.csv` | Eurostat Comext `ds-045409` | 167,026 | 2005-01 to 2026-09 |
 | `faostat_production_raw.csv` | FAOSTAT QCL | 597 | 2005 to 2024 |
 
 Row counts describe the manual download used in this project. A later download can return more rows or revised values.
