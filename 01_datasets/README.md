@@ -17,7 +17,7 @@ Row counts describe the manual download used in this project. A later download c
 
 # Option A: Python scripts
 
-The scripts are in [`03_scripts/python/extract`](../../03_scripts/python/extract). Run all commands from the repository root.
+The scripts are in [`03_scripts/python/extract`](../03_scripts/python/extract). Run all commands from the repository root.
 
 **1. Install the packages**
 
