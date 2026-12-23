@@ -22,7 +22,7 @@ UNIT = "I25"
 START = "2005-01"
 END = date.today().strftime("%Y-%m")
 
-OUTPUT_FILE = Path("data/bronze/eurostat_food_price_raw.csv")
+OUTPUT_FILE = Path("data/bronze/eurostat_food_price.csv")
 
 #Part B: build the URL and call the API
 
