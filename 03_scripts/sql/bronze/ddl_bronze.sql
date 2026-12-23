@@ -48,7 +48,7 @@ CREATE TABLE bronze.eurostat_comext_trade_raw (
 );
 GO
 
-IF OBJECT_ID('bronze.faostat_production', 'U') IS NOT NULL
+IF OBJECT_ID('bronze.faostat_production_raw', 'U') IS NOT NULL
     DROP TABLE bronze.faostat_production_raw;
 GO
 
