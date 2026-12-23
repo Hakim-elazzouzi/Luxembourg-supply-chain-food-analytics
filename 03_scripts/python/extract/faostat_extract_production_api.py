@@ -17,7 +17,7 @@ ITEMS = ["1062", "882", "1717", "1738", "1765", "1732", "1735"]
 ELEMENT = "2510"                     # Production
 START_YEAR = 2005
 END_YEAR = 2024
-OUTPUT_FILE = Path("data/bronze/faostat_production_raw.csv")
+OUTPUT_FILE = Path("data/bronze/faostat_production.csv")
 
 # Log in and get a fresh token
 user = os.environ["FAOSTAT_USER"]
