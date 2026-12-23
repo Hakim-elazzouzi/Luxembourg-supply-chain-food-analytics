@@ -14,6 +14,8 @@ WARNING:
     recreated. Reload them with: EXEC bronze.load_bronze;
 =============================================================
 */
+USE FoodSupplyChainDWH;
+GO
 
 IF OBJECT_ID ('bronze.eurostat_food_price','U') IS NOT NULL
 	DROP TABLE bronze.eurostat_food_price;
