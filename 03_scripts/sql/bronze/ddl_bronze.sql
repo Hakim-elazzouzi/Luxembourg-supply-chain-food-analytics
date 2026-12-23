@@ -15,9 +15,9 @@ WARNING:
 =============================================================
 */
 
-IF OBJECT_ID ('bronze.eurostat_food_price_raw','U') IS NOT NULL
-	DROP TABLE bronze.eurostat_food_price_raw;
-CREATE TABLE bronze.eurostat_food_price_raw (
+IF OBJECT_ID ('bronze.eurostat_food_price','U') IS NOT NULL
+	DROP TABLE bronze.eurostat_food_price;
+CREATE TABLE bronze.eurostat_food_price (
     dataflow     NVARCHAR(50),
     last_update  NVARCHAR(50),
     freq         NVARCHAR(20),
@@ -32,9 +32,9 @@ CREATE TABLE bronze.eurostat_food_price_raw (
 );
 GO
 
-IF OBJECT_ID ('bronze.eurostat_comext_trade_raw', 'U') IS NOT NULL
-    DROP TABLE bronze.eurostat_comext_trade_raw;
-CREATE TABLE bronze.eurostat_comext_trade_raw (
+IF OBJECT_ID ('bronze.eurostat_comext_trade', 'U') IS NOT NULL
+    DROP TABLE bronze.eurostat_comext_trade;
+CREATE TABLE bronze.eurostat_comext_trade (
     dataflow     NVARCHAR(50),
     last_update  NVARCHAR(50),
     freq         NVARCHAR(20),
@@ -48,11 +48,11 @@ CREATE TABLE bronze.eurostat_comext_trade_raw (
 );
 GO
 
-IF OBJECT_ID('bronze.faostat_production_raw', 'U') IS NOT NULL
-    DROP TABLE bronze.faostat_production_raw;
+IF OBJECT_ID('bronze.faostat_production', 'U') IS NOT NULL
+    DROP TABLE bronze.faostat_production;
 GO
 
-CREATE TABLE bronze.faostat_production_raw (
+CREATE TABLE bronze.faostat_production (
     domain_code       NVARCHAR(10),
     domain            NVARCHAR(100),
     area_code         INT,
