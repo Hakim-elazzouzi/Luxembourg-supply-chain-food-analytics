@@ -36,7 +36,7 @@ BEGIN
 		TRUNCATE TABLE  bronze.eurostat_food_price
 		PRINT '>> Inserting data'
 		BULK INSERT bronze.eurostat_food_price
-		FROM 'C:\Users\elazz\OneDrive\Bureau\Data Analytics\Portfolio Projects\Github Projects\new_files\datasets\raw\eurostat_food_price_raw.csv'
+		FROM 'C:\Users\elazz\OneDrive\Bureau\Data Analytics\Portfolio Projects\Github Projects\new_files\datasets\raw\eurostat_food_price.csv'
 		WITH (
 			FORMAT = 'CSV',
 			FIRSTROW = 2,
@@ -57,7 +57,7 @@ BEGIN
 		TRUNCATE TABLE bronze.eurostat_comext_trade
 		PRINT '>> Inserting data'
 		BULK INSERT bronze.eurostat_comext_trade
-		FROM 'C:\Users\elazz\OneDrive\Bureau\Data Analytics\Portfolio Projects\Github Projects\new_files\datasets\raw\eurostat_comext_trade_raw.csv'
+		FROM 'C:\Users\elazz\OneDrive\Bureau\Data Analytics\Portfolio Projects\Github Projects\new_files\datasets\raw\eurostat_comext_trade.csv'
 		WITH (
 			FORMAT = 'CSV',
 			FIRSTROW = 2,
@@ -80,7 +80,7 @@ BEGIN
 		TRUNCATE TABLE bronze.faostat_production
 		PRINT '>> Inserting data'
 		BULK INSERT bronze.faostat_production
-		FROM 'C:\Users\elazz\OneDrive\Bureau\Data Analytics\Portfolio Projects\Github Projects\new_files\datasets\raw\faostat_production_raw.csv'
+		FROM 'C:\Users\elazz\OneDrive\Bureau\Data Analytics\Portfolio Projects\Github Projects\new_files\datasets\raw\faostat_production.csv'
 		WITH (
 			FORMAT = 'CSV',
 			FIRSTROW = 2,
