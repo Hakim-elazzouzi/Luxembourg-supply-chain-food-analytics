@@ -19,7 +19,7 @@ INDICATORS = ["VALUE_IN_EUROS", "QUANTITY_IN_100KG"]
 START = "2005-01"
 END = date.today().strftime("%Y-%m")
 
-OUTPUT_FILE = Path("data/bronze/eurostat_comext_trade.csv")
+OUTPUT_FILE = Path("01_datasets/raw/eurostat_comext_trade.csv")
 
 # Part B: build the URL and call the API
 
