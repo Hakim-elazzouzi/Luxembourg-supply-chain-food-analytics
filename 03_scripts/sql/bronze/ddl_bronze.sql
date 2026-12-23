@@ -49,10 +49,10 @@ CREATE TABLE bronze.eurostat_comext_trade_raw (
 GO
 
 IF OBJECT_ID('bronze.faostat_production', 'U') IS NOT NULL
-    DROP TABLE bronze.faostat_production;
+    DROP TABLE bronze.faostat_production_raw;
 GO
 
-CREATE TABLE bronze.faostat_production (
+CREATE TABLE bronze.faostat_production_raw (
     domain_code       NVARCHAR(10),
     domain            NVARCHAR(100),
     area_code         INT,
