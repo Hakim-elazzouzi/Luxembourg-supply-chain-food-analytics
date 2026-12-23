@@ -4,9 +4,9 @@ The raw files are too large to include (the trade file is about 45 MB). Get them
 
 | Save as | Dataset | Rows | Period |
 |---|---|---|---|
-| `eurostat_food_price_raw.csv` | Eurostat `prc_fpmt_m` | 38,168 | 2005-01 to 2026-11 |
-| `eurostat_comext_trade_raw.csv` | Eurostat Comext `ds-045409` | 167,026 | 2005-01 to 2026-09 |
-| `faostat_production_raw.csv` | FAOSTAT QCL | 597 | 2005 to 2024 |
+| `eurostat_food_price.csv` | Eurostat `prc_fpmt_m` | 38,168 | 2005-01 to 2026-11 |
+| `eurostat_comext_trade.csv` | Eurostat Comext `ds-045409` | 167,026 | 2005-01 to 2026-09 |
+| `faostat_production.csv` | FAOSTAT QCL | 597 | 2005 to 2024 |
 
 Row counts describe the manual download used in this project. A later download can return more rows or revised values.
 
@@ -41,7 +41,7 @@ FAOSTAT_PASSWORD=your_password
 ```bash
 python 03_scripts/python/extract/eurostat_extract_food_prices.py
 python 03_scripts/python/extract/eurostat_extract_food_trade.py
-python 03_scripts/python/extract/faostat_extract_production_api.py
+python 03_scripts/python/extract/faostat_extract_food_production.py
 ```
 
 The Eurostat scripts need no login. They download from 2005-01 up to the latest month available.
