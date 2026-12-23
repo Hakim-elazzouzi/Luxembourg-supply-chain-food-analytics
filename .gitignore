@@ -1,8 +1,8 @@
 *.pbix
 *.pbit
 *.bak
-01_raw/*.csv
-02_power_query/*.csv
+01_datasets/source_*/*.csv
+03_scripts/power_query/output/*.csv
 .~lock*
 .DS_Store
 Thumbs.db
