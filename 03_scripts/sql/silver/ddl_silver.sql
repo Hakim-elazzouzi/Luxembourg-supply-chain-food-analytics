@@ -49,7 +49,6 @@ CREATE TABLE silver.eurostat_comext_trade (
     partner          NVARCHAR(200),
     product          NVARCHAR(200),
     flow             NVARCHAR(50),
-    indicators       NVARCHAR(50),
     time_period      NVARCHAR(20),
     value_eur        DECIMAL(18,2),    -- from VALUE_IN_EUROS
     quantity_tonnes  DECIMAL(18,3),    -- from QUANTITY_IN_100KG / 10
