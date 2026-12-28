@@ -3,8 +3,8 @@
 DDL Script: Create Silver Tables
 =============================================================
 Purpose:
-    Creates the three tables of the 'bronze' layer, which
-    hold the source files as they arrive (no cleaning):
+    Creates the three tables of the 'silver' layer, which
+    hold the cleaned and standardized data from 'bronze':
       - eurostat_food_price   (monthly price indices)
       - eurostat_comext_trade (monthly imports and exports)
       - faostat_production    (yearly food production)
