@@ -117,7 +117,7 @@ WHERE production_tonnes IS NULL OR production_tonnes <= 0
 -- Data Standardization & Consistency
 -- Data Standardization & Consistency
 SELECT DISTINCT area, country_code FROM silver.faostat_production;
-SELECT DISTINCT product_group FROM silver.faostat_production;
+SELECT DISTINCT item, product_group FROM silver.faostat_production;
 SELECT DISTINCT conversion_factor, production_method FROM silver.faostat_production;
 
 -- Conversion consistency
