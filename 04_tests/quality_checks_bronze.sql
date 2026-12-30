@@ -82,7 +82,7 @@ SELECT *
 FROM bronze.eurostat_food_price
 WHERE obs_value <= 0;
 
--- Labels to map
+-- -- Data Standardization & Consistency
 SELECT DISTINCT geo FROM bronze.eurostat_food_price ORDER BY geo;
 SELECT DISTINCT coicop18 FROM bronze.eurostat_food_price ORDER BY coicop18;
 SELECT DISTINCT indx FROM bronze.eurostat_food_price ORDER BY indx;
@@ -130,7 +130,7 @@ GROUP BY reporter, partner, product, flow,
     indicators, time_period, obs_value
 ORDER BY zero_values DESC;
 
--- Check labels to map
+-- -- Data Standardization & Consistency
 -- Expectation : reporter (4), partner (5), product (10) , flow (2)  and indicators (2)
 SELECT DISTINCT reporter   FROM bronze.eurostat_comext_trade;
 SELECT DISTINCT partner    FROM bronze.eurostat_comext_trade;
@@ -173,13 +173,13 @@ SELECT
     SUM(CASE WHEN value < 0 THEN 1 ELSE 0 END)     AS negative_values
 FROM bronze.faostat_production;
 
--- Check labels to map
+-- Data Standardization & Consistency
 -- Expectation : area (4), item (7), and unit (2)
 SELECT DISTINCT area FROM bronze.faostat_production;
 SELECT DISTINCT item FROM bronze.faostat_production;
 SELECT DISTINCT unit FROM bronze.faostat_production;
 
--- 4. Check Egg rows by country and unit
+-- Check Egg rows by country and unit
 SELECT area, unit, COUNT(*) AS row_count,
        MIN(year) AS first_year, MAX(year) AS last_year
 FROM bronze.faostat_production
