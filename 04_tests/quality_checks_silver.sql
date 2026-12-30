@@ -42,7 +42,7 @@ WHERE obs_value IS NULL
    OR date_key % 100 NOT BETWEEN 1 AND 12
    OR 'n/a' IN (country_code, product_group, index_code);
 
--- Standardization (check each mapping by eye)
+-- -- Data Standardization & Consistency (check each mapping by eye)
 -- Expectation: 5, 13 and 4 rows
 SELECT DISTINCT geo, country_code FROM silver.eurostat_food_price;
 SELECT DISTINCT coicop18, product_group FROM silver.eurostat_food_price;
@@ -73,7 +73,7 @@ WHERE value_eur IS NULL OR value_eur < 0
    OR date_key IS NULL
    OR 'n/a' IN (reporter_code, partner_code, product_group);
 
--- Standardization
+-- -- Data Standardization & Consistency
 -- Expectation: 4, 5 and 10 rows
 SELECT DISTINCT reporter, reporter_code FROM silver.eurostat_comext_trade;
 SELECT DISTINCT partner, partner_code FROM silver.eurostat_comext_trade;
@@ -114,6 +114,10 @@ FROM silver.faostat_production
 WHERE production_tonnes IS NULL OR production_tonnes <= 0
    OR conversion_factor IS NULL
    OR 'n/a' IN (country_code, product_group);
+-- Data Standardization & Consistency
+SELECT DISTINCT area FROM bronze.faostat_production;
+SELECT DISTINCT item FROM bronze.faostat_production;
+SELECT DISTINCT unit FROM bronze.faostat_production;
 
 -- Conversion consistency
 -- Expectation: no results
