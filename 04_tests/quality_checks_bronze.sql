@@ -82,7 +82,7 @@ SELECT *
 FROM bronze.eurostat_food_price
 WHERE obs_value <= 0;
 
--- -- Data Standardization & Consistency
+-- Data Standardization & Consistency
 SELECT DISTINCT geo FROM bronze.eurostat_food_price ORDER BY geo;
 SELECT DISTINCT coicop18 FROM bronze.eurostat_food_price ORDER BY coicop18;
 SELECT DISTINCT indx FROM bronze.eurostat_food_price ORDER BY indx;
@@ -130,7 +130,7 @@ GROUP BY reporter, partner, product, flow,
     indicators, time_period, obs_value
 ORDER BY zero_values DESC;
 
--- -- Data Standardization & Consistency
+-- Data Standardization & Consistency
 -- Expectation : reporter (4), partner (5), product (10) , flow (2)  and indicators (2)
 SELECT DISTINCT reporter   FROM bronze.eurostat_comext_trade;
 SELECT DISTINCT partner    FROM bronze.eurostat_comext_trade;
