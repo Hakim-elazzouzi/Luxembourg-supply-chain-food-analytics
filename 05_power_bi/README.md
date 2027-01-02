@@ -26,7 +26,7 @@ Which neighbor does Luxembourg depend on, and for what?
 ### 3. Self-sufficiency
 How much can each country cover from its own production?
 
-![Self-sufficiency](report_pages/03_self_sufficiency.png)
+![Self-sufficiency](report_pages/03_self-sufficiency.png)
 
 ### 4. Price vs dependency
 Do dependency and import prices go together with consumer prices?
