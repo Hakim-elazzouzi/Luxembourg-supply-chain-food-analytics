@@ -99,7 +99,7 @@ else "UNKNOWN"
 
 ## Dimension tables
 
-The three dimension tables are created by script in [`sql_load/01_schema_and_load.sql`](sql_load/01_schema_and_load.sql) (`Dim_Country`, `Dim_ProductCategory`, and a generated `Dim_Date` for 2005-01 to 2026-12, 264 rows).
+The three dimension tables are created by script in [`sql_load/01_schema_and_load.sql`](sql/01_schema_and_load.sql) (`Dim_Country`, `Dim_ProductCategory`, and a generated `Dim_Date` for 2005-01 to 2026-12, 264 rows).
 
 | Key | ProductGroup | Eurostat prices (COICOP) | Comext (HS chapter) | FAOSTAT item |
 |---|---|---|---|---|
