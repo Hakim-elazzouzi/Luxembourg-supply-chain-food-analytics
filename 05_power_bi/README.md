@@ -16,27 +16,27 @@ The report file (`.pbix`) and its theme are not published. They are available on
 ### 1. Overview
 How have food prices and trade changed compared with the neighbors?
 
-![Overview](report_pages/01_overview.PNG)
+![Overview](report_pages/01_overview.png)
 
 ### 2. Imports
 Which neighbor does Luxembourg depend on, and for what?
 
-![Imports](report_pages/02_imports.PNG)
+![Imports](report_pages/02_imports.png)
 
 ### 3. Self-sufficiency
 How much can each country cover from its own production?
 
-![Self-sufficiency](report_pages/03_self-sufficiency.PNG)
+![Self-sufficiency](report_pages/03_self_sufficiency.png)
 
 ### 4. Price vs dependency
 Do dependency and import prices go together with consumer prices?
 
-![Price vs dependency](report_pages/04_price_vs_dependency.PNG)
+![Price vs dependency](report_pages/04_price_vs_dependency.png)
 
 ### 5. About
 Sources and limitations.
 
-![About](report_pages/05_about.PNG)
+![About](report_pages/05_about.png)
 
 ## Data model
 
