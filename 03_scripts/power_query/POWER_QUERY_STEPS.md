@@ -3,7 +3,9 @@
 Goal: turn the long Eurostat and FAOSTAT labels into short codes shared by all three files, add a `ProductGroup` that maps three classification systems to one list, and export three clean fact files: `Fact_FoodPrice.csv`, `Fact_Trade.csv`, `Fact_Production.csv`.
 
 
-## Food price file (`eurostat_food_price_raw.csv`)
+> First version of the data preparation. Row counts are for the download of December 2026. The maintained pipeline is the SQL warehouse in [`../sql`](../sql).
+
+## Food price file (`eurostat_food_price.csv`)
 
 1. Remove `DATAFLOW`, `LAST UPDATE`, `freq`, `OBS_FLAG`, `CONF_STATUS`.
 2. `CountryCode`:
@@ -45,11 +47,11 @@ else "UNKNOWN"
 7. Make `YearMonth` unambiguous text: add `YearMonthText = Date.ToText([YearMonth], "yyyy-MM")`, remove the old `YearMonth`, rename `YearMonthText` to `YearMonth`.
 8. Filter out `(null)` in `IndexValue`.
 9. Duplicate check (Reference query > Group By `CountryCode`, `coicop18`, `IndexType`, `DateKey` > count rows > keep > 1): expect no rows. Use the raw `coicop18`, not `ProductGroup`.
-10. Export as `Fact_FoodPrice.csv` (CSV UTF-8). Expected: 36,966 rows after the null filter.
+10. Export as `Fact_FoodPrice.csv` (CSV UTF-8). Expected: 37,678 rows after the null filter.
 
 After every mapping step, filter the new column for `UNKNOWN`; any hit means a label did not match exactly.
 
-## Trade file (`eurostat_comext_trade_raw.csv`)
+## Trade file (`eurostat_comext_trade.csv`)
 
 1. Remove `DATAFLOW`, `LAST UPDATE`, `freq`.
 2. `ReporterCode`: same pattern as `CountryCode` above, on `[reporter]` (Belgium, Germany, France, Luxembourg).
@@ -73,9 +75,9 @@ else "UNKNOWN"
 6. Rename `OBS_VALUE` to `TradeValue`, `TIME_PERIOD` to `YearMonth`, `indicators` to `IndicatorType`, `flow` to `FlowType`.
 7. Add `DateKey` and fix `YearMonth` exactly as in the price file.
 8. Filter out `(null)` in `TradeValue`. Duplicate check on `ReporterCode`, `PartnerCode`, `product`, `FlowType`, `IndicatorType`, `DateKey` (raw `product`).
-9. Export as `Fact_Trade.csv`. Expected: 165,106 rows.
+9. Export as `Fact_Trade.csv`. Expected: 167,026 rows.
 
-## Production file (`faostat_production_raw.csv`)
+## Production file (`faostat_production.csv`)
 
 1. Remove `Domain Code`, `Domain`, `Area Code (FAO)`, `Element Code`, `Element`, `Item Code (FAO)`, `Year Code`, `Flag`, `Flag Description`, `Note`.
 2. `CountryCode`: exact match on `[Area]` (Belgium BE, France FR, Germany DE, Luxembourg LU).
